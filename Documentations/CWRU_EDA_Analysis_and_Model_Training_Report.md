@@ -1,10 +1,3 @@
-# CWRU Bearing-Fault Dataset: EDA Findings and Model-Training Plan
-
-**Prepared from:** the executed `CWRU_Professional_EDA` notebook, its pasted execution log, and the supplied `eda_outputs.zip` archive.  
-**Report date:** 29 November 2026  
-**Scope:** feature-table exploratory analysis and recommendations for the next modelling stage.
-
----
 
 ## 1. Why this analysis was done
 
